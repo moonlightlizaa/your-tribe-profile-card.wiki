@@ -8,3 +8,4 @@ Ik kwam er na een paar uur nog steeds niet uit dus was ik er even mee gestopt en
 
 ## De schetsen
 
+<img width="900" alt="Schetsen1" src="https://user-images.githubusercontent.com/106411511/189322948-d35b6433-619f-4ecb-bf58-1070eabab9b9.png">
