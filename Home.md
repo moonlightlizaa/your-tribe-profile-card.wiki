@@ -1,1 +1,3 @@
-Welcome to the your-tribe-profile-card wiki!
+Hier is de link naar mijn visitekaartje 
+
+https://eliza.student.fdnd.nl/
